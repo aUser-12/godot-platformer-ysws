@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cr7w2doflmybt" path="res://scenes/platform.tscn" id="2_lnu2h"]
 [ext_resource type="Texture2D" uid="uid://cmlbfqfrqiuqb" path="res://assets/sprites/world_tileset.png" id="2_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://duf2ea4mkovg4" path="res://scenes/coin.tscn" id="4_lbhrr"]
-[ext_resource type="PackedScene" uid="uid://c84dd7jyvp1sc" path="res://scenes/killzone.tscn" id="5_p57ef"]
+[ext_resource type="PackedScene" uid="uid://duwinbjs3lbog" path="res://scenes/killzone.tscn" id="5_p57ef"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
 texture = ExtResource("2_yqjtg")
